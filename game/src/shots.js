@@ -95,7 +95,7 @@ const POSES = {
     p.bestLap = 61.2;
     placeKart(world, byName(world, 'Sate'), 0.53, 2, 40);
     byName(world, 'Sate').speed = 470;
-    placeKart(world, byName(world, 'Krupuk'), 0.5, 2, -70);
+    placeKart(world, byName(world, 'Krupuk'), 0.52, 2, -70);
     byName(world, 'Krupuk').speed = 465;
     placeKart(world, byName(world, 'Es Teh'), 0.44, 2, 50);
     placeKart(world, byName(world, 'Gorengan'), 0.4, 2, -40);
